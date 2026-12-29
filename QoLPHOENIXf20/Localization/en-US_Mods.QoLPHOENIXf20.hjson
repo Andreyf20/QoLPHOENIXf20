@@ -26,3 +26,12 @@ Items: {
 		Tooltip: Weed is love, Weed is life
 	}
 }
+
+Configs: {
+	QoLPHOENIXf20Config: {
+		TerraprismaBagDrop: {
+			Label: Terraprisma drops from boss treasure bag
+			Tooltip: Enabled: Terraprisma joins the Empress of Light treasure bag's 20% weapon pool in Expert/Master. Classic keeps the vanilla raw daytime drop. Disabled: full vanilla behavior.
+		}
+	}
+}
