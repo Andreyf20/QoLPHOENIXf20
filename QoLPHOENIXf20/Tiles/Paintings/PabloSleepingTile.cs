@@ -5,9 +5,9 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Terraria.ObjectData;
 
-namespace PabloBoza.Tiles.Paintings
+namespace QoLPHOENIXf20.Tiles.Paintings
 {
-    public class McVagoSleepingTile : ModTile
+    public class PabloSleepingTile : ModTile
     {
         public override void SetStaticDefaults()
         {

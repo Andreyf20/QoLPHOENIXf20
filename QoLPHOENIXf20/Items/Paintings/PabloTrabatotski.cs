@@ -7,14 +7,12 @@ using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework;
 using ReLogic.Content;
 
-namespace PabloBoza.Items.Paintings
+namespace QoLPHOENIXf20.Items.Paintings
 {
     public class PabloTrabatotski : ModItem
     {
         public override void SetDefaults()
         {
-            Item.width = 48;
-            Item.height = 48;
             Item.maxStack = 99;
             Item.value = Item.buyPrice(0, 0, 0, 1); // 1 copper 
             Item.rare = ItemRarityID.LightRed;

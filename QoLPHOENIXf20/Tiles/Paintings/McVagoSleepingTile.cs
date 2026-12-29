@@ -5,9 +5,9 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Terraria.ObjectData;
 
-namespace PabloBoza.Tiles.Paintings
+namespace QoLPHOENIXf20.Tiles.Paintings
 {
-    public class PabloTrabatotskiTile : ModTile
+    public class McVagoSleepingTile : ModTile
     {
         public override void SetStaticDefaults()
         {
@@ -17,12 +17,12 @@ namespace PabloBoza.Tiles.Paintings
             TileID.Sets.FramesOnKillWall[Type] = true;
 
             TileObjectData.newTile.CopyFrom(TileObjectData.Style3x3Wall); // Needs wall or anchor doesn't work lmao
-            TileObjectData.newTile.Width = 5;
-            TileObjectData.newTile.Height = 4;
-            TileObjectData.newTile.CoordinateHeights = new int[] { 16, 16, 16, 16 };
+            TileObjectData.newTile.Width = 4;
+            TileObjectData.newTile.Height = 5;
+            TileObjectData.newTile.CoordinateHeights = new int[] { 16, 16, 16, 16, 16 };
             TileObjectData.newTile.CoordinateWidth = 16;
             TileObjectData.newTile.CoordinatePadding = 0;
-            TileObjectData.newTile.Origin = new Point16(4, 3); // Anchor point
+            TileObjectData.newTile.Origin = new Point16(3, 4); // Anchor point
             TileObjectData.addTile(Type);
 
             AddMapEntry(new Color(120, 85, 60), CreateMapEntryName());
